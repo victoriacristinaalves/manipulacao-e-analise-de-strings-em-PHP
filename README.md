@@ -1,1 +1,0 @@
-# manipulacao-e-analise-de-strings-em-PHP
