@@ -82,3 +82,14 @@ foreach ($livro_explodido as $palavra) {
 print("\n14. A maior palavra é $maior_palavra \n\n");
 
 // Questão 15
+
+$exclamacoes = substr_count($livro, "!");
+$interrogacoes = substr_count($livro, "?");
+
+if ($exclamacoes > $interrogacoes) {
+    print("15. O livro tem mais exclamações --> $exclamacoes, do que interrogações --> $interrogacoes. \n\n");
+} else if ($exclamacoes < $interrogacoes) {
+    print("15. O livro tem mais interrogações --> $interrogacoes, do que exclamações --> $exclamacoes. \n\n");
+} else {
+    print("15. O livro tem a mesma quantidade de exclamações ($exclamacoes) interrogações ($interrogacoes). \n\n");
+}
