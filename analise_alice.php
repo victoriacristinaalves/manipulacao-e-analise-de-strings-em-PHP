@@ -47,6 +47,24 @@ print("12. Usando substr_count: $quantidade_rei_substr. Usando preg_match_all: $
 
 // Questão 13
 
+$personagens = [];
+
+$personagens['Chapeleiro'] = mb_substr_count($livro, "Chapeleiro");
+$personagens['Coelho'] = mb_substr_count($livro, "Coelho");
+$personagens['Gato'] = mb_substr_count($livro, "Gato");
+$personagens['Lagarta'] = mb_substr_count($livro, "Lagarta");
+$personagens['Duquesa'] = mb_substr_count($livro, "Coelho");
+$personagens['Lebre'] = mb_substr_count($livro, "Lebre");
+$personagens['Tartaruga'] = mb_substr_count($livro, "Tartaruga");
+
+arsort($personagens);
+
+print("13. \n");
+
+foreach ($personagens as $key => $value) {
+    print(str_pad($key, 15) . $value . "\n");
+}
+
 // Questão 14
 
 $livro_limpo = str_replace(["\n", "\t", ";", ",", ".", "!", "?"], " ", $livro);
@@ -61,4 +79,6 @@ foreach ($livro_explodido as $palavra) {
     }
 }
 
-print("14. A maior palavra é $maior_palavra \n\n");
+print("\n14. A maior palavra é $maior_palavra \n\n");
+
+// Questão 15
